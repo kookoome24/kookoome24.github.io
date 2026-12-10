@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.kookoome24.bungeoppang",
+        "sha256_cert_fingerprints": ["5D:FA:C8:51:49:0F:9F:B7:0D:26:0D:55:3D:24:B2:A2:48:BC:8A:DE:53:D2:4D:85:91:D9:3E:56:95:47:C5:1C"]
+      }
+    }]
